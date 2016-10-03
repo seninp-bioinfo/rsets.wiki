@@ -189,7 +189,8 @@ The project description indicates:
      $ submission_ID         : num 290145
      $ submission_alias      : chr "BI.hmp_wgs"
      $ submission_accession  : chr "SRA020838"
-     $ submission_comment    : chr "Produced by user prodinfo on Wed Jun 30 09:24:58 EDT 2010"
+     $ submission_comment    : chr "Produced by user prodinfo on 
+                                         Wed Jun 30 09:24:58 EDT 2010"
      $ files                 : chr NA
      $ broker_name           : chr NA
      $ center_name           : chr "BI"
@@ -211,19 +212,22 @@ The project description indicates:
      $ study_ID            : num 16849
      $ study_alias         : chr "PRJNA48479"
      $ study_accession     : chr "SRP002163"
-     $ study_title         : chr "Human Microbiome Project (HMP) Metagenomic WGS Projects, 
+     $ study_title         : chr "Human Microbiome Project (HMP) 
+        Metagenomic WGS Projects, 
         deeper sequencing of the human microbiome samples: Production Phase"
      $ study_type          : chr "Metagenomics"
      $ study_abstract      : chr "The HMP metagenomes production phase represents the 
         shotgun sequencing of metagenomic DNA extracted from samples taken from mul...
      $ broker_name         : chr NA
      $ center_name         : chr NA
-     $ center_project_name : chr "Human Microbiome Project Metagenomes Production Phase"
+     $ center_project_name : chr "Human Microbiome Project Metagenomes 
+                                                           Production Phase"
      $ study_description   : chr NA
      $ related_studies     : chr NA
      $ primary_study       : chr NA
      $ sra_link            : chr NA
-     $ study_url_link      : chr "NIH Roadmap Project: http://nihroadmap.nih.gov/hmp/ || 
+     $ study_url_link      : chr "NIH Roadmap Project: 
+         http://nihroadmap.nih.gov/hmp/ || 
          NIH HMP DACC: http://www.hmpdacc.org/"
      $ xref_link           : chr NA
      $ study_entrez_link   : chr NA

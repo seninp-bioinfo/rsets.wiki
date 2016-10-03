@@ -61,8 +61,9 @@ The project description indicates:
 
 ### Sample data:
 
-    > rs <- dbGetQuery(sra_con, paste( "select * from SAMPLE where sample_accession = ",
-                                  shQuote("SRS011263", type = "sh"), sep = "" ))
+    > rs <- dbGetQuery(sra_con, paste( 
+       "select * from SAMPLE where sample_accession = ",
+        shQuote("SRS011263", type = "sh"), sep = "" ))
     > str(rs)
      $ sample_ID           : num 605538
      $ sample_alias        : chr "700015235"
@@ -81,19 +82,25 @@ The project description indicates:
      $ sample_entrez_link  : chr NA
      $ ddbj_link           : chr NA
      $ ena_link            : chr NA
-     $ sample_attribute    : chr gap_accession: phs000228 || submitter handle: EMMES_HMP || 
-       biospecimen repository: EMMES_HMP || study name: HMP Core Microbiome Sampling Protocol A (HMP-A) || 
-       study design: Case-Control || biospecimen repository sample id: 700015235 || 
-       submitted sample id: 700015235 || submitted subject id: 158742018 || gap_sample_id: 192132 || 
+     $ sample_attribute    : chr gap_accession: phs000228 || 
+       submitter handle: EMMES_HMP || 
+       biospecimen repository: EMMES_HMP || 
+       study name: HMP Core Microbiome Sampling Protocol A (HMP-A) || 
+       study design: Case-Control || 
+       biospecimen repository sample id: 700015235 || 
+       submitted sample id: 700015235 || submitted subject id: 158742018 || 
+       gap_sample_id: 192132 || 
        gap_subject_id: 241719 || sex: female || body site: G_DNA_Anterior nares || 
-       analyte type: G_DNA_Anterior nares || gap_consent_code: 1 || gap_consent_short_name: HMP
+       analyte type: G_DNA_Anterior nares || gap_consent_code: 1 || 
+       gap_consent_short_name: HMP
      $ submission_accession: chr "SRA012041"
      $ sradb_updated       : car "2016-07-02 10:21:04"
 
 ### Experiment data:
 
-    > rs <- dbGetQuery(sra_con, paste( "select * from EXPERIMENT where experiment_accession = ",
-                                              shQuote("SRX025210", type = "sh"), sep = "" ))
+    > rs <- dbGetQuery(sra_con, paste( 
+          "select * from EXPERIMENT where experiment_accession = ",
+          shQuote("SRX025210", type = "sh"), sep = "" ))
     > str(rs)
      $ experiment_ID                : num 819030
      $ bamFile                      : chr NA
@@ -105,8 +112,8 @@ The project description indicates:
      $ title                        : chr NA
      $ study_name                   : chr "hmp_wgs"
      $ study_accession              : chr "SRP002163"
-     $ design_description           : chr "LS454 sequencing of Human Microbiome Project Metagenomes 
-                       Production Phase HMPZ-764042746-700024024 fragment RANDOM library"
+     $ design_description           : car "LS454 sequencing of Human Microbiome Project
+       Metagenomes Production Phase HMPZ-764042746-700024024 fragment RANDOM library"
      $ sample_name                  : chr "700024024"
      $ sample_accession             : chr "SRS015369"
      $ sample_member                : chr NA
@@ -119,7 +126,8 @@ The project description indicates:
      $ library_construction_protocol: chr NA
      $ spot_length                  : int NA
      $ adapter_spec                 : chr NA
-     $ read_spec                    : chr "READ_INDEX: 0; READ_CLASS: Technical Read; READ_TYPE: 
+     $ read_spec                    : chr "READ_INDEX: 0; READ_CLASS: Technical Read; 
+        READ_TYPE: 
         Adapter; EXPECTED_BASECALL_TABLE: \n              \n             || 
         READ_INDEX: 1; READ_CLASS: Application Read; READ_TYPE: Forward; BASE_COORD: 5"
      $ platform                     : chr "LS454"
@@ -166,15 +174,17 @@ The project description indicates:
      $ ena_link            : chr NA
      $ run_attribute       : chr "flowcell_barcode: 61JCUAAXX || gssr_id: 41753.3 || 
         instrument_name: SL-XBB || lane: 3 || lsid: BROAD:SEQUENCING_SAMPLE:41753.3 || 
-        project: G4211 || run_barcode: 61JCUAAXX100510 || run_name: 100510_SL-XBB_0005_FC61JCUAAXX || 
+        project: G4211 || run_barcode: 61JCUAAXX100510 || 
+        run_name: 100510_SL-XBB_0005_FC61JCUAAXX || 
         work_request: 21990"
      $ submission_accession: chr "SRA020838"
      $ sradb_updated       : car "2016-07-02 02:59:38"
 
 ### Submission data:
 
-    > rs <- dbGetQuery(sra_con, paste( "select * from SUBMISSION where submission_accession = ",
-                          shQuote("SRA020838", type = "sh"), sep = "" ))
+    > rs <- dbGetQuery(sra_con, paste( 
+            "select * from SUBMISSION where submission_accession = ",
+            shQuote("SRA020838", type = "sh"), sep = "" ))
     > str(rs)
      $ submission_ID         : num 290145
      $ submission_alias      : chr "BI.hmp_wgs"
@@ -201,9 +211,11 @@ The project description indicates:
      $ study_ID            : num 16849
      $ study_alias         : chr "PRJNA48479"
      $ study_accession     : chr "SRP002163"
-     $ study_title         : chr "Human Microbiome Project (HMP) Metagenomic WGS Projects, deeper sequencing of the human microbiome samples: Production Phase"
+     $ study_title         : chr "Human Microbiome Project (HMP) Metagenomic WGS Projects, 
+        deeper sequencing of the human microbiome samples: Production Phase"
      $ study_type          : chr "Metagenomics"
-     $ study_abstract      : chr "The HMP metagenomes production phase represents the shotgun sequencing of metagenomic DNA extracted from samples taken from mul"| __truncated__
+     $ study_abstract      : chr "The HMP metagenomes production phase represents the 
+        shotgun sequencing of metagenomic DNA extracted from samples taken from mul...
      $ broker_name         : chr NA
      $ center_name         : chr NA
      $ center_project_name : chr "Human Microbiome Project Metagenomes Production Phase"
@@ -211,7 +223,8 @@ The project description indicates:
      $ related_studies     : chr NA
      $ primary_study       : chr NA
      $ sra_link            : chr NA
-     $ study_url_link      : chr "NIH Roadmap Project: http://nihroadmap.nih.gov/hmp/ || NIH HMP DACC: http://www.hmpdacc.org/"
+     $ study_url_link      : chr "NIH Roadmap Project: http://nihroadmap.nih.gov/hmp/ || 
+         NIH HMP DACC: http://www.hmpdacc.org/"
      $ xref_link           : chr NA
      $ study_entrez_link   : chr NA
      $ ddbj_link           : chr NA

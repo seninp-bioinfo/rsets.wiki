@@ -48,7 +48,7 @@
 ## 6.0 The database schema
 ![DB Schema!](https://raw.githubusercontent.com/seninp-bioinfo/rsets/master/data/sradb_schema.png)
 
-## 6.0 The data retrieval example
+## 7.0 The data retrieval example
 
 ### Project anterior_nares_SRR060400 from EDGEd128:
 

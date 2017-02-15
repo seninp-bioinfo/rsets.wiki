@@ -1,0 +1,1 @@
+[Reduction of Abeta amyloid pathology in APPPS1 transgenic mice in the absence of gut microbiota](http://www.nature.com/articles/srep41802)
